@@ -1,0 +1,20 @@
+{
+ "boyut": 160,
+ "seed": 42,
+ "siniflar": [
+  "cardboard",
+  "glass",
+  "metal",
+  "paper",
+  "plastic",
+  "trash"
+ ],
+ "kopya_silinen": 0,
+ "artirma_kopya": 1,
+ "bolum_sayilari_orijinal": {
+  "train": 1073,
+  "val": 230,
+  "test": 230
+ },
+ "egitim_toplam_artirma_dahil": 2146
+}
