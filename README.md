@@ -53,5 +53,3 @@ Eğitilmiş `model.pt` dosyaları repoda mevcuttur; sadece test defterlerini ça
 ## Veri seti
 
 6 sınıflı atık görüntü veri seti (cardboard, glass, metal, paper, plastic, trash), 1533 görsel.
-Sınıf adları ve sayıları TrashNet ile uyumludur, ancak orijinal kaynak henüz doğrulanmamıştır (TODO: kaynak/atıf eklenecek).
-Veri, önceki çalışmadan alınmıştır: [spolatuzelge/DeepLearning](https://github.com/spolatuzelge/DeepLearning/tree/main/Turkcell-Gelecegi-Yazanlar/301).
